@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { io } from "socket.io-client";
 
-const SOCKET_URL = "http://localhost:5000";
+const SOCKET_URL = "https://real-time-kanban-board-2az6.onrender.com";
 
 const COLUMNS = [
     { id: "todo", title: "To Do" },
